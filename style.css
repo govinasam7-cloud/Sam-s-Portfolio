@@ -1,0 +1,62 @@
+/* Universal selector */
+* {
+margin:0;
+padding:0;
+}
+
+/* Element selector */
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+}
+
+/* Class selector */
+.highlight {
+color: coral;
+}
+
+/* ID selector */
+#date {
+margin: 10px;
+font-style: italic;
+}
+
+/* Descendant selector */
+nav a {
+color: blue;
+text-decoration: none;
+margin-right: 15px;
+}
+
+/* Pseudo class */
+nav a:hover {
+color: red;
+}
+
+/* Layout styling */
+header {
+background-color: lightgray;
+padding: 20px;
+border-bottom: 2px solid black;
+}
+
+section {
+margin: 20px;
+padding: 10px;
+border: 1px solid #ccc;
+}
+
+ul {
+list-style: square;
+margin-left: 20px;
+}
+
+table {
+border-collapse: collapse;
+margin-top: 10px;
+}
+
+th, td {
+border: 1px solid black;
+padding: 5px;
+}
